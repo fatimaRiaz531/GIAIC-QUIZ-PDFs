@@ -1,0 +1,196 @@
+📘 Topic 2: Agent Configuration – MCQs
+
+CodeWithFadhi
+
+Q1. What is Agent Configuration primarily used for?
+
+A) To design UI elements
+B) To control how an agent behaves ✅
+C) To define SQL queries
+D) To store user passwords
+(Agent Configuration ka kaam hota hai agent ka behaviour control karna, jaise kaunse tools use kare, kaise jawab de)
+
+Q2. Which parameter in agent configuration specifies the LLM to be used?
+
+A) model ✅
+B) task
+C) context
+D) stream
+(model parameter define karta hai kaun sa LLM use hoga, e.g., GPT-4, Gemini)
+
+Q3. What happens if no default configuration is provided?
+
+A) Agent crashes immediately
+B) System chooses fallback/defaults ✅
+C) User must manually set before each run
+D) Nothing can run
+(Agar default config na ho to system apne default settings use karega)
+
+Q4. In YAML-based configuration, what does tools: define?
+
+A) Available functions/APIs ✅
+B) Page layout
+C) Memory size
+D) File system structure
+(tools: batata hai agent kaunse functions/APIs use karega)
+
+Q5. Which one is NOT part of agent configuration?
+
+A) Model selection
+B) Tool assignment
+C) Prompt structure
+D) CSS stylesheet ✅
+(CSS ka agent config se koi lena dena nahi hota)
+
+📄 Page Break
+
+Q6. Example code in Python: Which key configures model?
+agent = Agent(config={ "_____": "gpt-4.1" })
+
+
+A) context
+B) model ✅
+C) memory
+D) tool
+(Is code mai model key define karta hai kaunsa LLM run hoga)
+
+Q7. Which is true about dynamic agent configuration?
+
+A) It cannot be updated at runtime
+B) It can adapt based on context ✅
+C) It must always be static
+D) It is only for debugging
+(Dynamic config runtime pe context ke hisaab se update ho sakta hai)
+
+Q8. Why is agent configuration important?
+
+A) Without it, agents cannot adapt ✅
+B) It reduces token usage
+C) It is required for HTML rendering
+D) It blocks user input
+(Config ke bina agent properly adapt nahi karega tasks ke liye)
+
+Q9. Which config parameter sets how detailed a response is?
+
+A) temperature
+B) max_tokens ✅
+C) detail_level
+D) stream
+(max_tokens aur temperature control karte hain response ki detail aur randomness)
+
+Q10. In configuration, streaming=True means?
+
+A) Agent sends results in chunks ✅
+B) Agent runs only on YouTube
+C) Agent disables output
+D) Agent stores context
+(streaming=True ka matlab hai result step by step stream hoga instead of one-shot)
+
+📄 Page Break
+
+Q11. What does handoff in configuration enable?
+
+A) Transfer task to another agent ✅
+B) Save context to disk
+C) Restart LLM
+D) Shut down tools
+(handoff matlab ek agent se dusre agent ko task transfer karna)
+
+Q12. Which language is commonly used for agent config files?
+
+A) CSS
+B) HTML
+C) YAML/JSON ✅
+D) SQL
+(Config files mostly YAML ya JSON mai hoti hain)
+
+Q13. How do you pass multiple tools in config?
+
+A) tools: [ "search", "calendar" ] ✅
+B) tools: "search+calendar"
+C) tools: {search, calendar}
+D) tools: <search, calendar>
+(YAML mai tools list ke form mai diye jate hain [ ... ])
+
+Q14. Which of these is incorrect?
+
+A) config can define prompts
+B) config defines memory
+C) config defines UI animations ✅
+D) config defines tools
+(UI animations ka config se koi link nahi hota)
+
+Q15. Example: Which config enables agent reasoning depth?
+
+A) reasoning_level
+B) max_tokens ✅
+C) chain_of_thought
+D) toolset
+(Config mai max_tokens reasoning aur detail limit define karte hain)
+
+📄 Page Break
+
+Q16. If streaming=False, what happens?
+
+A) Agent crashes
+B) Agent gives full response at once ✅
+C) Agent ignores context
+D) Agent stops mid-way
+(Streaming disable karne pe agent pura response ek sath deta hai)
+
+Q17. Why do we separate configuration from code?
+
+A) To make it flexible and reusable ✅
+B) To confuse developers
+C) To reduce accuracy
+D) To avoid prompts
+(Config alag rakhne ka fayda flexibility aur reuse hai)
+
+Q18. In OpenAI Agents SDK, config is passed as?
+
+A) Dictionary ✅
+B) Array
+C) String only
+D) Function
+(Python mai config dictionary form mai hoti hai)
+
+Q19. Which setting controls randomness in agent responses?
+
+A) top_p
+B) max_tokens
+C) temperature ✅
+D) context
+(temperature aur top_p randomness control karte hain)
+
+Q20. Which of these is optional in config?
+
+A) Model
+B) Tools
+C) Memory
+D) CSS ✅
+(CSS ka config se koi lena dena nahi)
+
+📄 Page Break
+
+✅ Answer Key
+
+Q1) B
+Q2) A
+Q3) B
+Q4) A
+Q5) D
+Q6) B
+Q7) B
+Q8) A
+Q9) B
+Q10) A
+Q11) A
+Q12) C
+Q13) A
+Q14) C
+Q15) B
+Q16) B
+Q17) A
+Q18) A
+Q19) C
+Q20) D
